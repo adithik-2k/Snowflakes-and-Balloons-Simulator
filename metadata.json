@@ -1,0 +1,8 @@
+{
+  "name": "Snowflakes and Balloons Simulator",
+  "description": "An elegant, single-screen application with formal controls to simulate falling snowflakes or floating balloons for a fixed duration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
